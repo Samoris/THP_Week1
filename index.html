@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Google</title>
+
+  <!-- Google Sans Text (official fallback) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Text:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="top-nav">
+    <div></div>
+    <div class="nav-right">
+      <a href="#">Gmail</a>
+      <a href="#">Images</a>
+      <div class="apps-icon">⋮⋮⋮</div>
+      <button class="sign-in-btn">Sign in</button>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="main">
+    <div class="logo">Google</div>
+
+    <!-- Search -->
+    <form class="search-box" action="https://www.google.com/search" method="GET">
+      <div class="search-wrapper">
+
+        <!-- Left (+ upload) -->
+        <label class="icon left-icon" title="Search with file">
+          <input type="file" hidden />
+          <svg viewBox="0 0 24 24">
+            <path d="M19 11H13V5h-2v6H5v2h6v6h2v-6h6z"/>
+          </svg>
+        </label>
+
+        <!-- Input -->
+        <input type="text" name="q" aria-label="Search" />
+
+        <!-- Right icons -->
+        <div class="search-icons">
+
+          <!-- Voice -->
+          <div class="icon" title="Search by voice">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3z"/>
+              <path d="M17 12a5 5 0 0 1-10 0H5a7 7 0 0 0 14 0z"/>
+              <path d="M11 19h2v3h-2z"/>
+            </svg>
+          </div>
+
+          <!-- Image -->
+          <div class="icon" title="Search by image">
+            <svg viewBox="0 0 24 24">
+              <path d="M21 19V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2zM8.5 13.5l2.5 3 3.5-4.5L19 18H5l3.5-4.5z"/>
+            </svg>
+          </div>
+
+          <!-- AI Mode -->
+          <div class="icon ai-icon" title="AI Mode">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2l1.8 4.6L18 8l-4.2 1.4L12 14l-1.8-4.6L6 8l4.2-1.4z"/>
+              <path d="M19 14l1 2.6L23 18l-3 1.4L19 22l-1-2.6L15 18l3-1.4z"/>
+            </svg>
+          </div>
+
+        </div>
+      </div>
+    </form>
+
+    <div class="buttons">
+      <button>Google Search</button>
+      <button>I'm Feeling Lucky</button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">Nigeria</div>
+    <div class="footer-bottom">
+      <div>
+        <a href="#">About</a>
+        <a href="#">Advertising</a>
+        <a href="#">Business</a>
+        <a href="#">How Search works</a>
+      </div>
+      <div>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Settings</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
